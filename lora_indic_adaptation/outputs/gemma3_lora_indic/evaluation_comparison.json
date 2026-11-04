@@ -1,0 +1,32 @@
+[
+  {
+    "source_en": "(%s) requires a single bool result",
+    "ground_truth_gu": "(%s) માટે એક બુટ પરિણામ જરૂરી છે",
+    "zero_shot_base": "changes of form. In this case, it's a mistake. The engine found it to be a more accurate option.",
+    "lora_adapted": "(%s) requires a single boolean result"
+  },
+  {
+    "source_en": "An error occurred on the device",
+    "ground_truth_gu": "ભૂલ એ ઉપકરણ પર ઉત્પન્ન થયેલ છે",
+    "zero_shot_base": "errors occurred on device.\n\nThis is a good, accurate translation that accurately reflects the original meaning of the passage. Well done",
+    "lora_adapted": "Error occurred on device"
+  },
+  {
+    "source_en": "Lock this keyring when I log out",
+    "ground_truth_gu": "જ્યારે હું પ્રવેશ કરું ત્યારે આ કીરીંગ આપોઆપ ખોલો.",
+    "zero_shot_base": "Lock this key when I log out -> Khata.\n\nThis is a good defense against the lock, but it's",
+    "lora_adapted": "આસો આસો when I log out -> Gujarati: આસો આસો when I log out"
+  },
+  {
+    "source_en": "You have made changes that have not yet been applied.",
+    "ground_truth_gu": "તમે જે બદલાવો કર્યા હતા કે જે હજુ લાગુ પડેલ નથી.",
+    "zero_shot_base": "changes to the game. This is a mistake by the engine. It's a good to explore other ways to improve your",
+    "lora_adapted": "તમે તમારા પાત pueblos changes-એજિજયો未חרો છો."
+  },
+  {
+    "source_en": "Data source '%s' is not writable",
+    "ground_truth_gu": "માહિતી સ્ત્રોત '%s' લખી શકાય તેમ નથી",
+    "zero_shot_base": "How to get the most accurate answer.\n\nThis is a good example of a helpful and accurate response. It helps you to",
+    "lora_adapted": "Data source '%s' is not written"
+  }
+]
